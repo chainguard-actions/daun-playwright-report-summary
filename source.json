@@ -4,8 +4,13 @@
   "version": "v4.1.1",
   "commit_sha": "5359ae22f265fd2dfdb7744a0cc6614c5c3abde6",
   "url": "https://github.com/daun/playwright-report-summary",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/daun/playwright-report-summary/v4.1.1/sha256-67d7f9108459220f419c31d4c0b5169577965160ff0dd20f51f62bd450cd9d05.tar.gz",
+    "sha256": "67d7f9108459220f419c31d4c0b5169577965160ff0dd20f51f62bd450cd9d05",
+    "size_bytes": 732642
+  }
 }
